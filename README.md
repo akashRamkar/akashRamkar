@@ -1,24 +1,37 @@
-<h1 align="center">Hi 👋, I'm Akash Ramesh Ramkar</h1>
-<h3 align="center">A passionate developer and Tech enthusiast learning from making mistakes. Exploring a lot of new things.</h3>
+# Hi, I'm Akash Ramkar 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=akashramkar&label=Profile%20views&color=0e75b6&style=flat" alt="akashramkar" /> </p>
+**Product Engineer at TCS, Pune.** I build AI agents and design-to-code systems that take products from Figma to production.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=akashramkar" alt="akashramkar" /></a> </p>
+[Portfolio](https://akash-ramkar.vercel.app/) · [LinkedIn](https://linkedin.com/in/akash-ramkar) · [Email](mailto:akashrramkar2001@gmail.com) · [LeetCode](https://leetcode.com/akashramkar)
 
-- 🌱 I’m currently learning **React.js and Backend Framework**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/akash-ramkar-038995217/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akash-ramkar-038995217/" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/akashramkar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="akashramkar" height="30" width="40" /></a>
-</p>
+### What I'm working on
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+- **Shipped at TCS:** built the Figma-to-React engine behind a design-to-code platform. A Figma link goes in; a working React + Tailwind app comes out, through three LLM stages running on RabbitMQ workers.
+- **Now:** building **Luffy**, a UX artifact agent. An orchestrator hands work to specialist subagents that produce project briefs, personas and task flows for designers.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=akashramkar&show_icons=true&locale=en&layout=compact" alt="akashramkar" /></p>
+### What I build
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=akashramkar&show_icons=true&locale=en" alt="akashramkar" /></p>
+| | |
+|---|---|
+| **AI agents** | Multi-agent workflows with LangGraph, LangChain and deepagents on Azure OpenAI |
+| **Design-to-code** | Figma API pipelines that turn designs into production React |
+| **Scalable backends** | FastAPI and Spring Boot services, RabbitMQ queues, KEDA autoscaling on Azure Container Apps |
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=akashramkar&" alt="akashramkar" /></p>
+### Highlights
 
+- 🏆 Runner-up, **TCS AI Friday**, a company-wide AI competition
+- 🎓 Anthropic certified: [Claude Developer Foundations](https://www.credly.com/badges/99413183-b85a-450d-9019-aaf67fe4e789/public_url) · [Claude Architect Foundations](https://www.credly.com/badges/320ed231-d5fc-46a5-911d-5db19fd7b032/public_url) · [Claude Architect Professional](https://www.credly.com/badges/75fe7c3b-1fa6-44b1-8980-33c4170eaa07/public_url)
+
+### Stack
+
+- **Languages:** Python · TypeScript · JavaScript · Java · SQL
+- **AI & agents:** LangGraph · LangChain · deepagents · Azure OpenAI · prompt design
+- **Backend:** FastAPI · Spring Boot · RabbitMQ · PostgreSQL · SSE
+- **Frontend:** React · TypeScript · Tailwind CSS · Figma API
+- **Cloud & DevOps:** Azure Container Apps · KEDA · GitLab CI/CD · Docker
+
+---
+
+Recruiting, collaborating, or just curious about agents? [Get in touch](https://akash-ramkar.vercel.app/#contact). I usually reply within a couple of days.
